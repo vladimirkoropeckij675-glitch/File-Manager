@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">ApexFiles</string>
+    <string name="author_name">ApexMods</string>
+    <string name="nav_explorer">Files</string>
+    <string name="nav_terminal">Terminal</string>
+    <string name="nav_studio">APK &amp; NDK</string>
+    <string name="nav_settings">Settings</string>
+    <string name="grant_all_files">Grant All Files Access</string>
+    <string name="open_terminal_here">Open Terminal Here</string>
+</resources>

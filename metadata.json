@@ -1,0 +1,6 @@
+{
+  "name": "ApexFiles",
+  "description": "Advanced Android file manager, terminal, built-in Python engine, NDK/APK builder, hex editor, APK editor, signer, and APKS/XAPK converter by ApexMods.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
